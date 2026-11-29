@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b3fa8">
+  <title>KisanMitra — Climate &amp; Crop Decision Support</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+
+  <a href="#advisory-form" class="skip-link">Skip to advisory form</a>
+
+  <!-- Offline banner -->
+  <div id="offline-banner" class="banner banner-offline" hidden>
+    <span id="offline-banner-text"></span>
+  </div>
+
+  <!-- Demo status banner -->
+  <div id="demo-status" class="banner banner-info" hidden></div>
+
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="header-brand-bar">
+      <div class="header-brand-inner">
+        <a href="#" class="brand-logo-link brand-logo-right" aria-label="KisanMitra home">
+          <img src="./assets/icon-192.png" alt="" class="partner-logo brand-mark">
+          <span class="brand-name-text">KisanMitra</span>
+        </a>
+        <span class="header-tagline-chip">Right Decision. Right Time.</span>
+        <div class="header-center-title">
+          <div class="event-kicker">Hyperlocal Climate &amp; Crop Advisory</div>
+        </div>
+      </div>
+    </div>
+
+    <nav class="sticky-nav">
+      <div class="nav-scroll">
+        <a href="#hero" class="nav-pill nav-pill-accent">Home</a>
+        <a href="#problem" class="nav-pill">Problem</a>
+        <a href="#solution" class="nav-pill">Solution</a>
+        <a href="#features" class="nav-pill">Features</a>
+        <a href="#demo" class="nav-pill">Live Demo</a>
+        <a href="#impact" class="nav-pill">Impact</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="container">
+
+    <!-- ========== Hero ========== -->
+    <section id="hero" class="section hero-section reveal-on-scroll">
+      <div class="card hero-card">
+        <div class="hero-top-row">
+          <span class="hackathon-badge">Climate Hackathon 2026</span>
+          <span class="tagline-pill">Offline-first PWA</span>
+        </div>
+        <h1 class="hero-title">KisanMitra</h1>
+        <p class="hero-subtitle">Hyperlocal climate and crop decision support for smallholder farmers. Get spray, sowing, and harvest advisories in English, Hindi, and Marathi.</p>
+        <div class="hero-cta-row">
+          <a href="#advisory-form" class="btn btn-primary">Get Advisory</a>
+          <a href="#demo" class="btn btn-outline">Try Demo</a>
+        </div>
+        <div class="install-note" hidden>
+          📱 Install this PWA for offline use — open your browser menu and select "Add to Home Screen".
+        </div>
+        <div class="team-placeholders">
+          <div class="team-chip"><span class="team-label">Built by</span> <span class="team-value">KisanMitra Team</span></div>
+          <div class="team-chip"><span class="team-label">Languages</span> <span class="team-value">EN • HI • MR</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Problem Statement ========== -->
+    <section id="problem" class="section problem-layout reveal-on-scroll">
+      <div class="problem-points">
+        <div class="section-heading-wrap">
+          <span class="section-tag">The Problem</span>
+          <h2 class="section-title">Smallholder farmers lose crops to untimely weather</h2>
+        </div>
+        <div class="point-card">
+          <div class="num-circle num-blue">1</div>
+          <div>
+            <p><strong>Spray washout</strong> — Pesticide sprayed just before rain is wasted.</p>
+          </div>
+        </div>
+        <div class="point-card">
+          <div class="num-circle num-blue">2</div>
+          <div>
+            <p><strong>Poor germination</strong> — Sowing in dry or waterlogged soil kills seeds.</p>
+          </div>
+        </div>
+        <div class="point-card">
+          <div class="num-circle num-blue">3</div>
+          <div>
+            <p><strong>Harvest loss</strong> — Heatwaves and hail damage cut crops.</p>
+          </div>
+        </div>
+      </div>
+      <div class="photo-card reveal-on-scroll">
+        <img src="./assets/bg.jpg" alt="Farm field" class="farm-photo">
+        <p class="photo-caption">Unpredictable weather puts smallholder farms at risk.</p>
+      </div>
+    </section>
+
+    <div class="stat-highlight-card reveal-on-scroll">
+      <div class="big-stat-number">72h</div>
+      <p class="big-stat-caption">Lookahead window for spray, sowing, and harvest decisions</p>
+    </div>
+
+    <!-- ========== Solution / Features ========== -->
+    <section id="solution" class="section grid-3 reveal-on-scroll">
+      <div class="section-heading-wrap">
+        <span class="section-tag">The Solution</span>
+        <h2 class="section-title">Right decision, right time</h2>
+      </div>
+      <div class="card feature-card">
+        <div class="card-header-row">
+          <div class="num-circle num-lime">🌧️</div>
+          <h3>Spray &amp; Irrigation</h3>
+        </div>
+        <p>48-hour rain and wind forecast tells you when it is safe to spray.</p>
+      </div>
+      <div class="card feature-card">
+        <div class="card-header-row">
+          <div class="num-circle num-lime">🌱</div>
+          <h3>Smart Sowing</h3>
+        </div>
+        <p>Top-soil moisture data helps you sow at the right moisture level.</p>
+      </div>
+      <div class="card feature-card">
+        <div class="card-header-row">
+          <div class="num-circle num-lime">🌾</div>
+          <h3>Harvest Timing</h3>
+        </div>
+        <p>72-hour heatwave, hail, and storm alerts protect your crop.</p>
+      </div>
+    </section>
+
+    <section id="features" class="section features-grid reveal-on-scroll">
+      <div class="section-heading-wrap">
+        <span class="section-tag">Features</span>
+        <h2 class="section-title">Built for farmers, works offline</h2>
+      </div>
+      <div class="card feature-card">
+        <div class="card-header-row">
+          <div class="num-circle num-blue">⚡</div>
+          <h3>Offline-first</h3>
+        </div>
+        <p>Works without internet once advisory is cached.</p>
+      </div>
+      <div class="card feature-card">
+        <div class="card-header-row">
+          <div class="num-circle num-blue">🔊</div>
+          <h3>Voice readout</h3>
+        </div>
+        <p>Listen to advisories in English, Hindi, or Marathi.</p>
+      </div>
+      <div class="card feature-card">
+        <div class="card-header-row">
+          <div class="num-circle num-blue">📲</div>
+          <h3>Share via SMS / WhatsApp</h3>
+        </div>
+        <p>Send plain-text alerts to any basic phone.</p>
+      </div>
+      <div class="card feature-card">
+        <div class="card-header-row">
+          <div class="num-circle num-blue">🇮🇳</div>
+          <h3>PIN-code lookup</h3>
+        </div>
+        <p>Search by village name or 6-digit Indian PIN code.</p>
+      </div>
+      <div class="card feature-card">
+        <div class="card-header-row">
+          <div class="num-circle num-blue">📱</div>
+          <h3>PWA Install</h3>
+        </div>
+        <p>Install to home screen like a native app.</p>
+      </div>
+    </section>
+
+    <!-- ========== Live Demo ========== -->
+    <section id="demo" class="section reveal-on-scroll">
+      <div class="card demo-panel">
+        <div class="section-heading-wrap">
+          <span class="section-tag">Live Demo</span>
+          <h2 class="section-title">Get your hyperlocal advisory</h2>
+        </div>
+
+        <form id="advisory-form" class="lookup-form demo-controls-top">
+          <div class="input-row">
+            <label for="location-input" class="input-label">Village name or 6-digit PIN code</label>
+            <input
+              type="text"
+              id="location-input"
+              placeholder="e.g. 412108 or Shirur"
+              autocomplete="off"
+              required
+            >
+            <button type="submit" id="fetch-advisory-btn" class="btn btn-primary">Get Advisory</button>
+          </div>
+
+          <div class="quick-samples">
+            <span class="sample-label">Quick pick:</span>
+            <button type="button" class="sample-chip" data-query="412108">Pune (412108)</button>
+            <button type="button" class="sample-chip" data-query="400001">Mumbai (400001)</button>
+            <button type="button" class="sample-chip" data-query="110001">Delhi (110001)</button>
+            <button type="button" class="sample-chip" data-query="500001">Hyderabad (500001)</button>
+          </div>
+
+          <div class="lang-toggle" role="radiogroup" aria-label="Choose language">
+            <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">English</button>
+            <button type="button" class="lang-btn" data-lang="hi" aria-pressed="false">हिन्दी</button>
+            <button type="button" class="lang-btn" data-lang="mr" aria-pressed="false">मराठी</button>
+          </div>
+        </form>
+
+        <div id="voice-status" class="voice-status" hidden></div>
+
+        <div id="location-meta" class="location-meta" hidden>
+          <div class="meta-place">
+            <span class="meta-badge">📍</span>
+            <strong id="resolved-place-name"></strong>
+          </div>
+          <div id="resolved-coords" class="meta-coords"></div>
+          <div class="meta-metrics">
+            <div class="metric-pill"><span class="metric-k">Temp</span><strong id="metric-temp"></strong></div>
+            <div class="metric-pill"><span class="metric-k">Rain 48h</span><strong id="metric-rain"></strong></div>
+            <div class="metric-pill"><span class="metric-k">Soil</span><strong id="metric-soil"></strong></div>
+            <div class="metric-pill"><span class="metric-k">Wind</span><strong id="metric-wind"></strong></div>
+          </div>
+        </div>
+
+        <div id="action-cards-grid" class="action-cards-grid">
+          <p class="loading-placeholder">Enter a location and fetch advisory to see action cards.</p>
+        </div>
+
+        <div id="seven-day-wrap" class="seven-day-wrap" hidden>
+          <div class="seven-day-head">
+            <h3 id="seven-day-title"></h3>
+            <span id="cache-sync-badge" class="cache-badge"></span>
+          </div>
+          <div id="seven-day-strip" class="seven-day-strip"></div>
+        </div>
+
+        <div id="share-bar" class="share-bar" hidden>
+          <div class="share-info">
+            <span id="share-heading"></span>
+            <span>Plain-text alert works on any basic phone.</span>
+          </div>
+          <div class="share-actions">
+            <a id="sms-share-link" class="btn btn-secondary btn-sm">💬 SMS</a>
+            <a id="whatsapp-share-link" class="btn btn-secondary btn-sm">📲 WhatsApp</a>
+            <button id="copy-advisory-btn" class="btn btn-outline btn-sm">📋 Copy</button>
+          </div>
+        </div>
+
+        <button id="install-app-btn" class="btn btn-lime btn-sm" hidden>Install App</button>
+        <div id="install-status-msg" class="install-status" hidden></div>
+      </div>
+    </section>
+
+    <!-- ========== Comparison Table ========== -->
+    <section id="comparison" class="section comparison-card reveal-on-scroll">
+      <div class="section-heading-wrap">
+        <span class="section-tag">Comparison</span>
+        <h2 class="section-title">Before vs After KisanMitra</h2>
+      </div>
+      <table class="comparison-table">
+        <thead>
+          <tr>
+            <th>Situation</th>
+            <th>Without KisanMitra</th>
+            <th>With KisanMitra</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th>Spraying before rain</th>
+            <td class="col-kisan">Pesticide washed away, crop damaged</td>
+            <td>48h rain forecast prevents waste</td>
+          </tr>
+          <tr>
+            <th>Sowing in wrong moisture</th>
+            <td class="col-kisan">Poor germination, re-sowing cost</td>
+            <td>Soil moisture check before sowing</td>
+          </tr>
+          <tr>
+            <th>Harvest during heatwave</th>
+            <td class="col-kisan">Grain loss, quality drop</td>
+            <td>72h heatwave alert, early harvest</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- ========== Impact ========== -->
+    <section id="impact" class="section reveal-on-scroll">
+      <div class="section-heading-wrap">
+        <span class="section-tag">Impact</span>
+        <h2 class="section-title">Numbers that matter</h2>
+      </div>
+      <div class="grid-4">
+        <div class="card impact-card">
+          <div class="impact-number">72h</div>
+          <p class="impact-label">Lookahead forecast window</p>
+        </div>
+        <div class="card impact-card">
+          <div class="impact-number">3</div>
+          <p class="impact-label">Languages: EN, HI, MR</p>
+        </div>
+        <div class="card impact-card">
+          <div class="impact-number">0</div>
+          <p class="impact-label">Backend required — fully client-side</p>
+        </div>
+        <div class="card impact-card">
+          <div class="impact-number">100%</div>
+          <p class="impact-label">Works offline after first load</p>
+        </div>
+      </div>
+      <p class="use-case-banner reveal-on-scroll">Right Decision. Right Time.</p>
+    </section>
+
+    <!-- ========== Footer ========== -->
+    <footer class="site-footer reveal-on-scroll">
+      <div class="card footer-card">
+        <div class="footer-top">
+          <div>
+            <p class="footer-tagline">KisanMitra</p>
+            <h2 class="footer-title">Climate &amp; Crop Decision Support</h2>
+          </div>
+          <div class="footer-logos">
+            <img src="./assets/icon-192.png" alt="KisanMitra" class="partner-logo">
+          </div>
+        </div>
+        <div class="footer-meta">
+          <div class="footer-col">
+            <h3>Product</h3>
+            <ul>
+              <li>Spray &amp; Irrigation Advisory</li>
+              <li>Smart Sowing Guidance</li>
+              <li>Harvest Timing Alerts</li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3>Resources</h3>
+            <ul>
+              <li>Offline-first PWA</li>
+              <li>Voice readout (EN / HI / MR)</li>
+              <li>SMS &amp; WhatsApp sharing</li>
+            </ul>
+          </div>
+        </div>
+        <p style="text-align:center; font-size:0.85rem; color:var(--ink-muted); margin-top:1rem;">&copy; 2026 KisanMitra. Right Decision. Right Time.</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="./app.js"></script>
+
+  <!-- ============================================================
+       Ganini AI TTS patch — Hindi & Marathi via Ganini AI API
+       English keeps using the existing Web Speech agent in app.js.
+       No backend required — pure client-side fetch + Audio playback.
+       ============================================================ -->
+  <script>
+    (function() {
+      'use strict';
+
+      const GNANI_API_KEY = 'vach_1ytE2CY5X2DIC1TbQZs33vZpWrNLM4X8b7On5mhP7mIXJornBlxZzqcppSqRKa8z6wgwgVliqzLxW1PO6xTQprafaB6sqmFK_ec2c9447ada99f6e777d8ee90259c291';
+
+      // If Ganini's real endpoint is different, change this URL.
+      const GNANI_API_URL = 'https://app.gnani.ai/voice/v1/text-to-speech';
+
+      let currentAudio = null;
+
+      function stopAudio() {
+        if (currentAudio) {
+          currentAudio.pause();
+          currentAudio.src = '';
+          currentAudio.remove();
+          currentAudio = null;
+        }
+      }
+
+      async function speakGanini(text, langCode) {
+        // Map browser lang codes to Ganini language codes
+        const ganiniLang = langCode === 'hi-IN' ? 'hi' : langCode === 'mr-IN' ? 'mr' : null;
+        if (!ganiniLang) return false;
+
+        const vs = document.getElementById('voice-status');
+        if (vs) {
+          vs.hidden = false;
+          vs.textContent = langCode === 'hi-IN' ? '🔊 Speaking in Hindi…' : '🔊 Speaking in Marathi…';
+          vs.className = 'voice-status speaking';
+        }
+
+        stopAudio();
+
+        try {
+          const response = await fetch(GNANI_API_URL, {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+              'Authorization': `Bearer ${GNANI_API_KEY}`
+              // If Ganini needs X-API-Key instead, swap the header above for:
+              // 'X-API-Key': GNANI_API_KEY,
+            },
+            body: JSON.stringify({
+              text: text,
+              language: ganiniLang
+              // Add extra fields if Ganini requires them, e.g.:
+              // voice_id: 'hi-female',
+              // format: 'mp3'
+            })
+          });
+
+          if (!response.ok) {
+            const errText = await response.text();
+            throw new Error(`Ganini ${response.status}: ${errText}`);
+          }
+
+          const blob = await response.blob();
+          const audioUrl = URL.createObjectURL(blob);
+          currentAudio = new Audio(audioUrl);
+          currentAudio.play();
+
+          currentAudio.onended = () => {
+            URL.revokeObjectURL(audioUrl);
+            stopAudio();
+            if (vs) { vs.hidden = true; vs.textContent = ''; }
+          };
+
+          currentAudio.onerror = () => {
+            stopAudio();
+            if (vs) { vs.hidden = true; }
+          };
+
+          return true;
+        } catch (err) {
+          console.error('Ganini TTS error:', err);
+          stopAudio();
+          if (vs) {
+            vs.hidden = false;
+            vs.textContent = '❌ Ganini voice unavailable — read the card text instead.';
+            vs.className = 'voice-status error';
+          }
+          return false;
+        }
+      }
+
+      // Override renderAdvisory to wire Listen buttons correctly:
+      //   Hindi / Marathi -> Ganini AI only (no Web Speech fallback)
+      //   English         -> existing Web Speech agent in app.js
+      const origRenderAdvisory = window.renderAdvisory;
+      if (typeof origRenderAdvisory === 'function') {
+        window.renderAdvisory = function() {
+          origRenderAdvisory.call(this);
+
+          document.querySelectorAll('.listen-btn').forEach((btn) => {
+            const clone = btn.cloneNode(true);
+            btn.parentNode.replaceChild(clone, btn);
+
+            clone.addEventListener('click', async function() {
+              const cardId = this.dataset.speakCard;
+              const grid = document.getElementById('action-cards-grid');
+              const card = grid.querySelector(`article[data-card-id="${cardId}"]`);
+              if (!card) return;
+
+              const domain = card.querySelector('.action-domain')?.textContent || '';
+              const instruction = card.querySelector('.action-instruction')?.textContent || '';
+              const reason = card.querySelector('.action-reason')?.textContent || '';
+              const spoken = `${domain}. ${instruction}. ${reason}`;
+
+              const activeLang = document.querySelector('.lang-btn.active');
+              const lang = activeLang ? activeLang.dataset.lang : 'en';
+              const langCode = lang === 'en' ? 'en-IN' : lang === 'hi' ? 'hi-IN' : 'mr-IN';
+
+              // ---- Hindi / Marathi: Ganini AI only ----
+              if (langCode === 'hi-IN' || langCode === 'mr-IN') {
+                const ok = await speakGanini(spoken, langCode);
+                if (!ok) {
+                  // Ganini failed — error already shown in voice-status
+                }
+                return;
+              }
+
+              // ---- English: existing Web Speech agent ----
+              if (window.gnaniTTS && window.gnaniTTS.synthesize) {
+                const utterance = await window.gnaniTTS.synthesize(spoken, langCode);
+                if (utterance) {
+                  window.speechSynthesis.speak(utterance);
+                  return;
+                }
+              }
+              if (window.speakCardText) {
+                window.speakCardText(spoken, langCode);
+              }
+            });
+          });
+        };
+      }
+    })();
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,32 @@
+{
+  "name": "KisanMitra — Climate & Crop Decision Support",
+  "short_name": "KisanMitra",
+  "description": "Offline-first hyperlocal climate and crop decision support for smallholder farmers. Right Decision. Right Time.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#EDEDED",
+  "theme_color": "#0B3FA8",
+  "lang": "en-IN",
+  "categories": ["weather", "agriculture", "utilities"],
+  "icons": [
+    {
+      "src": "./assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icon-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
